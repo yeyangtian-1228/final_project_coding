@@ -24,6 +24,8 @@ header {
     font-size: 24px;
     font-weight: bold;
     color: #6b3fa0;
+    display: block;
+    text-decoration: none;
 }
 
 nav li {

@@ -48,7 +48,6 @@ nav a.current {
 }
 
 main {
-    max-width: 1000px;
     margin: 0 auto;
     padding: 30px 20px;
     min-height: 80vh;
@@ -109,7 +108,7 @@ section h2 {
 }
 
 #answer-input {
-    width: 500px;
+    width: 100%;
     height: 140px;
     margin: 0;
     padding: 10px;
@@ -122,7 +121,7 @@ section h2 {
 }
 
 #recommendation-input {
-    width: 500px;
+    width: 100%;
     height: 140px;
     margin: 0;
     padding: 10px;
@@ -136,7 +135,8 @@ section h2 {
 
 .answer-row {
     display: flex;
-    align-items: flex-end;
+    flex-direction: column;
+    align-items: flex-start;
     gap: 15px;
 }
 
@@ -158,23 +158,6 @@ section h2 {
     font-family: Georgia, serif;
     font-size: 18px;
     cursor: pointer;
-}
-
-@media (max-width: 599px) {
-    .answer-row {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    #answer-input,
-    #recommendation-input {
-        width: 100%;
-    }
-
-    #answer-btn,
-    #recommendation-btn {
-        width: 140px;
-    }
 }
 
 .movie img {
@@ -222,10 +205,22 @@ footer {
 }
 
 @media (min-width: 1000px) {
+    main {
+        width: 1000px;
+    }
     section {
         grid-template-columns: 1fr 1fr 1fr;
     }
     .story { grid-template-columns: 1fr 1fr;
+    }
+    .answer-row {
+        flex-direction: row;
+        align-items: flex-end;
+    }
+
+    #answer-input,
+    #recommendation-input {
+        width: 500px;
     }
 
     

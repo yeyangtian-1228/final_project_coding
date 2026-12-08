@@ -178,6 +178,9 @@ section h2 {
     .movie img {
         transition: none;
     }
+    .movie img:hover {
+        transform: none;
+    }
 }
 
 .movie h3 {
@@ -206,7 +209,7 @@ footer {
 
 @media (min-width: 1000px) {
     main {
-        width: 1000px;
+        width: 960px;
     }
     section {
         grid-template-columns: 1fr 1fr 1fr;
